@@ -1,0 +1,209 @@
+.history-container {
+  max-width: "80vw";
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+/* .fetch-container {
+  display: flex;
+ 
+
+  margin-top: 20px;
+} */
+
+.date-form {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  /* border: 1px solid red; */
+}
+
+/* CSS */
+.button-17 {
+  align-items: center;
+  appearance: none;
+  background-color: #fff;
+  border-radius: 24px;
+  border-style: none;
+  box-shadow: rgba(0, 0, 0, 0.2) 0 3px 5px -1px,
+    rgba(0, 0, 0, 0.14) 0 6px 10px 0, rgba(0, 0, 0, 0.12) 0 1px 18px 0;
+  box-sizing: border-box;
+  color: #3c4043;
+  cursor: pointer;
+  display: inline-flex;
+  fill: currentcolor;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: 0.25px;
+  line-height: normal;
+  max-width: 100%;
+  overflow: visible;
+  padding: 2px 24px;
+  position: relative;
+  text-align: center;
+  text-transform: none;
+  transition: box-shadow 280ms cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 15ms linear 30ms, transform 270ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: auto;
+  will-change: transform, opacity;
+  z-index: 0;
+}
+
+.button-17:hover {
+  background: #f6f9fe;
+  color: #174ea6;
+}
+
+.button-17:active {
+  box-shadow: 0 4px 4px 0 rgb(60 64 67 / 30%),
+    0 8px 12px 6px rgb(60 64 67 / 15%);
+  outline: none;
+}
+
+.button-17:focus {
+  outline: none;
+  border: 2px solid #4285f4;
+}
+
+.button-17:not(:disabled) {
+  box-shadow: rgba(60, 64, 67, 0.3) 0 1px 3px 0,
+    rgba(60, 64, 67, 0.15) 0 4px 8px 3px;
+}
+
+.button-17:not(:disabled):hover {
+  box-shadow: rgba(60, 64, 67, 0.3) 0 2px 3px 0,
+    rgba(60, 64, 67, 0.15) 0 6px 10px 4px;
+}
+
+.button-17:not(:disabled):focus {
+  box-shadow: rgba(60, 64, 67, 0.3) 0 1px 3px 0,
+    rgba(60, 64, 67, 0.15) 0 4px 8px 3px;
+}
+
+.button-17:not(:disabled):active {
+  box-shadow: rgba(60, 64, 67, 0.3) 0 4px 4px 0,
+    rgba(60, 64, 67, 0.15) 0 8px 12px 6px;
+}
+
+.button-17:disabled {
+  box-shadow: rgba(60, 64, 67, 0.3) 0 1px 3px 0,
+    rgba(60, 64, 67, 0.15) 0 4px 8px 3px;
+}
+
+/* DatePickerStyles.css */
+
+/* Container styling */
+.date-range-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  font-family: "Arial", sans-serif;
+}
+
+label {
+  font-size: 18px; /* Larger font size */
+  color: #2c3e50; /* Dark color for better readability */
+  font-weight: bold; /* Make label bold */
+  text-transform: capitalize; /* Capitalize label text */
+}
+/* Heading styling */
+.date-range-container h2 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Label styling for date fields */
+.date-picker label {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* Custom DatePicker input styling */
+.custom-datepicker {
+  border: 2px solid #3498db;
+  margin-left: 10px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  outline: none;
+  width: 250px;
+  transition: border-color 0.3s ease;
+}
+
+/* Custom DatePicker input on focus */
+.custom-datepicker:focus {
+  border-color: #2980b9;
+}
+
+/* Custom date picker container */
+
+/* Date input field background */
+.react-datepicker__input-container input {
+  background-color: #f7f7f7;
+  color: #333;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.react-datepicker__input-container input:focus {
+  border-color: #3498db;
+}
+
+/* DatePicker calendar dropdown */
+.react-datepicker__header {
+  background-color: #3498db;
+  color: white;
+  border-radius: 5px 5px 0 0;
+  padding: 10px;
+}
+
+.react-datepicker__current-month {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.react-datepicker__day-names {
+  font-size: 14px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.react-datepicker__day {
+  font-size: 14px;
+  color: #333;
+  border-radius: 50%;
+  padding: 10px;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover effect for days */
+.react-datepicker__day:hover {
+  background-color: #f1f1f1;
+}
+
+/* Selected day styling */
+.react-datepicker__day--selected {
+  background-color: #3498db;
+  color: white;
+}
+
+/* Disabled day styling */
+.react-datepicker__day--disabled {
+  color: #ddd;
+}

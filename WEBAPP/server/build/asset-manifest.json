@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.74147ebc.css",
+    "main.js": "/static/js/main.b4848042.js",
+    "static/media/ibfpl-pipeline.geojson": "/static/media/ibfpl-pipeline.c8cdb6a77b492c80a8d8.geojson",
+    "index.html": "/index.html",
+    "main.74147ebc.css.map": "/static/css/main.74147ebc.css.map",
+    "main.b4848042.js.map": "/static/js/main.b4848042.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.74147ebc.css",
+    "static/js/main.b4848042.js"
+  ]
+}
